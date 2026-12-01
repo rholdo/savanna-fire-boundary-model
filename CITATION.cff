@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below and the archived version of the code."
+title: "savanna-fire-boundary-model: individual-based model of fire, neighborhood effects, and woody cover spatial structure"
+type: software
+authors:
+  - family-names: Holdo
+    given-names: Ricardo M.
+    orcid: "https://orcid.org/0000-0002-2484-0587"
+    affiliation: "Odum School of Ecology, University of Georgia"
+  - family-names: Hoffmann
+    given-names: William A.
+    orcid: "https://orcid.org/0000-0002-1926-823X"
+    affiliation: "Department of Plant and Microbial Biology, North Carolina State University"
+repository-code: "https://github.com/rholdo/savanna-fire-boundary-model"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-01"
+keywords:
+  - savanna
+  - fire
+  - individual-based model
+  - neighborhood effects
+  - alternative stable states
+  - spatial clustering
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Holdo
+      given-names: Ricardo M.
+      orcid: "https://orcid.org/0000-0002-2484-0587"
+    - family-names: Hoffmann
+      given-names: William A.
+      orcid: "https://orcid.org/0000-0002-1926-823X"
+  title: "Neighborhood size and variability in tree growth modulate the effects of fire on woody cover spatial structure"
+  journal: "Ecology Letters"
+  year: 2026
